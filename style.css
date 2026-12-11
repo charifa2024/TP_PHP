@@ -175,6 +175,8 @@ th a { color: inherit; text-decoration: none; }
 th a:hover, th a.active { color: var(--primary); }
 tbody tr:hover { background: #f8fafc; }
 td.empty { padding: 32px; color: var(--muted); text-align: center; }
+td .actions { flex-wrap: nowrap; justify-content: flex-end; }
+td:last-child { width: 1%; white-space: nowrap; }
 
 /* ---------- Récapitulatif ---------- */
 .recap { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; margin: 0 0 20px; }
@@ -263,6 +265,9 @@ td.empty { padding: 32px; color: var(--muted); text-align: center; }
 .file-name { font-weight: 600; word-break: break-all; }
 
 /* ---------- Petits écrans ---------- */
+@media (max-width: 760px) {
+    .col-extra { display: none; }
+}
 @media (max-width: 640px) {
     .form-row { grid-template-columns: 1fr; }
     .card { padding: 20px; }
