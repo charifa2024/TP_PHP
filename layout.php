@@ -1,4 +1,7 @@
 <?php
+// Heure du Maroc pour toutes les dates affichées par PHP
+date_default_timezone_set('Africa/Casablanca');
+
 // Échappe un texte avant de l'afficher (protection contre les failles XSS)
 function e($texte): string
 {
