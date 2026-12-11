@@ -94,7 +94,8 @@ a.tp-card:hover { transform: translateY(-3px); border-color: var(--primary); }
 .tp-card .num { font-size: .78rem; font-weight: 700; letter-spacing: .1em; color: var(--primary); }
 .tp-card h3 { margin: 4px 0 8px; font-size: 1.2rem; }
 .tp-card p { margin: 0 0 16px; color: var(--muted); font-size: .93rem; flex: 1; }
-.tp-card.absent { background: transparent; box-shadow: none; border-style: dashed; opacity: .7; }
+.tp-card.absent { background: #f8fafc; border: 1px dashed #cbd5e1; box-shadow: none; }
+.tp-card.absent .num, .tp-card.absent h3 { color: var(--muted); }
 .tag {
     align-self: flex-start;
     padding: 3px 10px;

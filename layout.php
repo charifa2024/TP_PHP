@@ -18,7 +18,7 @@ function entete(string $surtitre, string $titre, string $description = '', strin
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($titre) ?> · TP PHP &amp; MySQL</title>
-    <link rel="stylesheet" href="<?= $racine ?>style.css">
+    <link rel="stylesheet" href="<?= $racine ?>style.css?v=<?= filemtime(__DIR__ . '/style.css') ?>">
 </head>
 <body>
 <header class="hero">
